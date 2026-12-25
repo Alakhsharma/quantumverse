@@ -109,6 +109,13 @@ Known limits: 3D drag/pinch feel and iOS file downloads need on-device
 confirmation; the cryostat thermal model is educational; circuit sharing is a
 copyable share code, not a URL.
 
+Mobile layout (26 Dec 2026): fixed the iPhone report of the quantum-computer
+3D model hiding off the right edge and page formatting breaking — responsive
+3D camera framing for portrait canvases, no page-level horizontal overflow,
+non-overlapping cryostat component chips, stacked thermal-simulation cards
+on phones, and full-width preset/2D-3D controls. Verified at 390px phone
+width in a browser probe; real-device Safari confirmation still welcome.
+
 ## Tech
 
 React + TypeScript, Tailwind CSS, KaTeX, Three.js (WebGL), Recharts.
